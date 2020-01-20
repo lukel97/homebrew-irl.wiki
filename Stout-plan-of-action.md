@@ -1,7 +1,7 @@
 [Handy vid for BIAB method](https://www.youtube.com/watch?v=WgwNOMvCBAo)
 
 # Mashing
-1. Bring 22L of water to 75C
+1. Bring 22L of water to 70.6C
 2. Add in grain bill
 3. Keep to 66C, for 60 mins?
 4. Take out and squeeze tea bag thing
