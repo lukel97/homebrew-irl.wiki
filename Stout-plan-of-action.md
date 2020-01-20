@@ -13,4 +13,6 @@
 4. add chilling yoke with 5 mins remaining to sterilise it
 
 # Chilling
-1. Chill wort to 20C
+1. Chill wort to 20C in the mashing pot
+2. Transfer to the fermentation vessel
+3. Add yeast
