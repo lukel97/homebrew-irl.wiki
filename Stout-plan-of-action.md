@@ -16,3 +16,6 @@
 1. Chill wort to 20C in the mashing pot
 2. Transfer to the fermentation vessel
 3. Add yeast
+
+Original gravity:
+1.060
