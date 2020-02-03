@@ -14,3 +14,7 @@ https://beerrecipes.org/Recipe/1166/raspberry-wheat-ag.html?gb=np&fpop=1
 - Bring 24L of water to 70C (Strike temperature)
 - Add in grain bill
 - Mash for 60 mins
+
+# Boil
+- Add hops immediately (60 mins remaining)
+- Boil for 60 mins
