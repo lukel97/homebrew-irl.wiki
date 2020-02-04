@@ -1,0 +1,7 @@
+- Heltec Lora32 boards/Espressif ESP32-Wroom/basically anything with Wi-Fi
+  - We only need the one device, and would like to avoid a gateway
+- [Waterproof DS18B20 Digital temperature sensor](https://www.adafruit.com/product/381)
+- Sensors from the kit:
+  - Gas -- can measure fermentation rates?
+  - Alcohol -- can potentially measure ABV based off of alcohol gas present?
+  - Linear temperature -- monitor ambient (room) temperature
