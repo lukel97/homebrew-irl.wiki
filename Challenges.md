@@ -1,0 +1,7 @@
+- How do we waterproof
+- Using PID such that the device can operate and maintain the temperature in the absence of an internet connection
+- How can we override this over the internet?
+  - How will we authenticate users so that attackers can't control different devices
+  - Cannot use a login system - device has no method of inputting username and password
+  - Unique QR code to identify it? Is this enough?
+  - Or use bluetooth?
