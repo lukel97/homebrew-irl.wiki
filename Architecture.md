@@ -1,0 +1,1 @@
+Board <-> MQTT <-> Google IoT <-> Google Pub/Sub <-> Cloud Functions -> Firestore -> Api -> Website
