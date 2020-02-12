@@ -20,3 +20,4 @@ https://beerrecipes.org/Recipe/1166/raspberry-wheat-ag.html?gb=np&fpop=1
 - Boil for 60 mins
 
 Initial gravity: 1.050
+Gravity at transfer to secondary fermentation: 1.005
