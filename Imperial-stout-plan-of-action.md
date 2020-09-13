@@ -12,3 +12,4 @@
 - Done at 1hr30m
 
 Drop to 20.5 degrees at the end of boil
+ makes 19l
